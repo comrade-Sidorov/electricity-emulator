@@ -4,7 +4,7 @@ project(electricity-emulator CXX)
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
-add_executable(ee src/main.cpp)
+add_executable(ee src/main.cpp src/common-calc-modul.hpp)
 
 target_compile_options(ee PRIVATE -Wall -Wextra -Wpedantic)
 
